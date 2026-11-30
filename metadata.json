@@ -1,0 +1,6 @@
+{
+  "name": "SplitSmart",
+  "description": "Group Expense Splitter & Budget Analytics Platform — a frontend-only financial management, debt simplification, and personal budgeting application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
